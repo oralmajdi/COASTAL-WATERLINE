@@ -1,0 +1,19 @@
+COASTAL WATERLINE | Track 1: Environment
+Oral Majdi Abdel Hafiz Yousef
+Tatweer Hackathon 2026
+
+- Proposed 100% off-grid solar atmospheric water harvesting plus passive radiative cooling. Water production, net energy and costs require field measurement.
+- DHT22 temperature/humidity, PIR motion, calculated dew point, fixed 80% RH cutoff. Below 80% and at 28°C or above, detected visitors can receive micro-mist plus airflow if modeled water, wind and energy conditions permit. At 80% and above, mist off; fan-only airflow when visitors and power permit. At an empty track, the public fan and mist remain off while eligible harvesting and storage can continue.
+- Fixed shaded walking and cycling route cooling arches with buried heat-resistant insulated HDPE/PEX pipes. Central protected water bank supplies the proposed network, subject to appropriate water-quality requirements.
+- All eligible overflow after the reserve fills is directed to approved mangrove and waterfront greenery irrigation. The target is reduced waste and municipal water dependence. No panel rinsing or wave-energy feature.
+- Illuminated transparent condensation showcases demonstrate harvesting; drinking-water refills and public aerosol mist use require appropriate treatment, testing and approval. Reuse near protected ecosystems requires site approval. No actual potable-water or carbon-free claim.
+
+
+Open index.html and choose English or Arabic. The reference scenario presets are Al Marfa Summer Peak (42°C / 65% RH / occupied), Al Sila Humidity >80% (36°C / 85% RH / occupied), and Empty Track (39°C / 72% RH / unoccupied). The supplied illustrative water potential, comfort and stay formulas are exposed in COASTAL BREEZE with explicit labels. The shared controller uses the Magnus dew-point estimate rather than the rough shortcut in the supplied initial code. COASTAL WATERLINE also includes a power- and coil-limited water-recovery model, and the underground pipe comparison. The QR encoder uses the public HTTPS site URL after hosting. The site does not conduct actual reservations, transactions, field tests, cooling or water generation.
+The ESP32 sketch retains the user-provided DHT22/PIR and relay-command logic with temperature threshold 28°C and RH >=80% mist-off. It includes interlock checks and defaults to disabled physical outputs. Native C++ decision tests passed. Arduino ESP32 compilation/flashing and physical deployment remain unverified.
+
+Two earlier anonymous usability feedback exports are included per track. These are preserved unchanged. They are self-reported and concern the earlier software prototype. The example quotes in the supplied reference include placeholder names and unconfirmed statements; they are not substituted for the actual records. New features have passed automated mock-DOM software tests and portable C++ tests, not new participant testing or physical validation.
+
+Phase 1: one proposed solar condensation hub + eight mobile fans at Al Marfa Corniche.
+Phase 2: Al Sila waterfront, camping zones and Liwa festival grounds.
+Phase 3: QR rewards with willing coastal businesses.

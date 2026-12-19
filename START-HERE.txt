@@ -1,0 +1,10 @@
+COASTAL WATERLINE — Track 1: Environment
+
+1. Open index.html in Chrome or Edge. No installation needed.
+2. For Cloudflare, publish index.html only. For GitHub, upload index.html, README.md and firmware/; exclude confidential participant records.
+3. Use the English SUBMISSION.txt in the competition dashboard.
+4. Inspect demo/COASTAL-WATERLINE-Model-Demo.mp4 and the earlier user evidence in evidence/. Do not claim the video is participant footage.
+5. verification/ contains automated model-check outputs, and firmware/ contains the dry-run draft ESP32 code and portable C++ test.
+6. If a presentation is required, use presentation/COASTAL-Joint-Final-Pitch.pdf (combined 7-slide pitch).
+
+No hardware or competition submission is represented as completed.
